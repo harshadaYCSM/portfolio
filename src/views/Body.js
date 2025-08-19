@@ -1,4 +1,5 @@
 import React from "react";
+import { Box } from "@mui/material";
 import About from "../components/About";
 // import Projects from "./Projects";
 import Skills from "../components/Skills";
@@ -7,29 +8,28 @@ import Work from "../components/Work";
 import Intro from "../components/Intro";
 
 function Body() {
-
   // The ids assigned to sections act as guides to anchor tags in NavBar
   return (
-    <div className="body">
-      <section id="intro">
+    <Box component="main">
+      <Box component="section" id="intro">
         <Intro />
-      </section>
-      <section id="about">
+      </Box>
+      <Box component="section" id="about">
         <About />
-      </section>
-      <section id="skills">
+      </Box>
+      <Box component="section" id="skills">
         <Skills />
-      </section>
-      <section id="work">
+      </Box>
+      <Box component="section" id="work">
         <Work />
-      </section>
-      {/* <section id="projects">
+      </Box>
+      {/* <Box component="section" id="projects">
         <Projects />
-      </section> */}
-      <section id="contact">
+      </Box> */}
+      <Box component="section" id="contact">
         <Contact />
-      </section>
-    </div>
+      </Box>
+    </Box>
   );
 }
 
